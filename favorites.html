@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yelsy Studio | Favorites</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page page-favorites">
+  <a href="index.html" class="back-btn" aria-label="Back to landing">← Back</a>
+  <div class="scene">
+    <div class="decor" aria-hidden="true">
+      <span class="leaf leaf-1"></span>
+      <span class="leaf leaf-2"></span>
+      <span class="leaf leaf-3"></span>
+      <span class="leaf leaf-4"></span>
+      <span class="cloud cloud-1"></span>
+      <span class="cloud cloud-2"></span>
+    </div>
+    <div class="scene-flower scene-flower-left"></div>
+    <div class="scene-flower scene-flower-right"></div>
+
+    <main class="board board--page">
+      <nav class="board-tabs" aria-label="Primary">
+        <a class="tab" href="main.html">About Me</a>
+        <a class="tab active" href="favorites.html">Favorites</a>
+        <a class="tab" href="gallery.html">Gallery</a>
+      </nav>
+
+      <section class="favorites-collection">
+        <div class="favorites-block">
+          <div class="fav-header">
+            <h2 class="fav-title"><span class="fav-accent">Favorite Albums</span></h2>
+
+          </div>
+          <div class="masonry">
+            <article class="photo-card" style="background-image:url('assets/alb1.jpg')" role="img" aria-label="photo 1">
+              <button class="heart" aria-pressed="false" title="Save to favorites">❤</button>
+            </article>
+            <article class="photo-card" style="background-image:url('assets/alb2.jpg')" role="img" aria-label="photo 2">
+              <button class="heart" aria-pressed="false">❤</button>
+            </article>
+            <article class="photo-card" style="background-image:url('assets/alb3.jpg')" role="img" aria-label="photo 3">
+              <button class="heart" aria-pressed="false">❤</button>
+            </article>
+          </div>
+        </div>
+
+        <div class="favorites-block">
+          <div class="fav-header">
+            <h2 class="fav-title"><span class="fav-accent">Favorite Foods</span></h2>
+          </div>
+          <div class="masonry">
+            <article class="photo-card" style="background-image:url('assets/food1.jpg')" role="img" aria-label="photo 4">
+              <button class="heart" aria-pressed="false">❤</button>
+            </article>
+            <article class="photo-card" style="background-image:url('assets/food2.jpg')" role="img" aria-label="photo 5">
+              <button class="heart" aria-pressed="false">❤</button>
+            </article>
+            <article class="photo-card" style="background-image:url('assets/food3.jpg')" role="img" aria-label="photo 6">
+              <button class="heart" aria-pressed="false">❤</button>
+            </article>
+          </div>
+        </div>
+
+        <div class="favorites-block">
+          <div class="fav-header">
+            <h2 class="fav-title"><span class="fav-accent">Favorite Drinks</span></h2>
+          </div>
+          <div class="masonry">
+            <article class="photo-card" style="background-image:url('assets/drink1.jpg')" role="img" aria-label="photo 7">
+              <button class="heart" aria-pressed="false">❤</button>
+            </article>
+            <article class="photo-card" style="background-image:url('assets/drink2.jpg')" role="img" aria-label="photo 8">
+              <button class="heart" aria-pressed="false">❤</button>
+            </article>
+            <article class="photo-card" style="background-image:url('assets/drink3.jpg')" role="img" aria-label="photo 9">
+              <button class="heart" aria-pressed="false">❤</button>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    // Heart toggle for favorites
+    document.addEventListener('click', function (e) {
+      if (!e.target.classList) return;
+      if (e.target.classList.contains('heart')) {
+        const btn = e.target;
+        const pressed = btn.classList.toggle('liked');
+        btn.setAttribute('aria-pressed', pressed ? 'true' : 'false');
+      }
+    });
+  </script>
+</body>
+</html>
