@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 820" role="img" aria-label="pink tulip">
+  <defs>
+    <linearGradient id="stem" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8ac64e"/>
+      <stop offset="1" stop-color="#4f8d2e"/>
+    </linearGradient>
+    <linearGradient id="petal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8c0d3"/>
+      <stop offset="0.55" stop-color="#ef89ad"/>
+      <stop offset="1" stop-color="#d96f97"/>
+    </linearGradient>
+    <radialGradient id="petalShine" cx="0.4" cy="0.2" r="0.9">
+      <stop offset="0" stop-color="#ffe6ef" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#ffe6ef" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.2"/>
+    </filter>
+  </defs>
+  <path d="M159 246c-4 82-9 182-7 304 1 76 5 165 12 270" fill="none" stroke="url(#stem)" stroke-width="14" stroke-linecap="round"/>
+  <path d="M158 375c-56-13-98 19-112 71 34 6 87-7 117-52" fill="#83bc4a" opacity="0.9"/>
+  <path d="M161 452c47-26 92-18 124 17-26 23-82 34-126-9" fill="#6ea63a" opacity="0.92"/>
+  <path d="M95 232c5-75 40-120 77-126 29-5 54 13 66 46-2 55-31 96-69 109-28 10-60-1-74-29Z" fill="url(#petal)"/>
+  <path d="M95 232c30-7 56-37 68-90 9 40 26 64 51 74" fill="none" stroke="#c85f8b" stroke-width="4" opacity="0.7"/>
+  <ellipse cx="151" cy="157" rx="72" ry="58" fill="url(#petalShine)"/>
+  <ellipse cx="157" cy="251" rx="86" ry="14" fill="#4f8d2e" opacity="0.25" filter="url(#blur)"/>
+</svg>
